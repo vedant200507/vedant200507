@@ -72,28 +72,6 @@ A web-based Blood Bank Management System developed to manage donor information, 
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=vedant200507&show_icons=true&theme=tokyonight" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedant200507&layout=compact&theme=tokyonight"/>
-
-</p>
-
----
-
-## 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=vedant200507&theme=tokyonight"/>
-
-</p>
-
----
-
 ## 📫 Connect With Me
 
 - 💼 LinkedIn: [https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME](https://www.linkedin.com/in/vedant-kolapkar-ab6242242/?skipRedirect=true)
